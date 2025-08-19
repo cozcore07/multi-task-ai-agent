@@ -1,4 +1,4 @@
-# **🤖 Multi-Task AI Agent Platform**
+# **🤖repo Multi-Task AI Agent Platform**
 A modular AI-driven system designed to automate skincare product trial analysis, content creation, order processing, and executive reporting — powered by Grok3 and built for operational efficiency.
 
 🚀 Features
